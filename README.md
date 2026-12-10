@@ -28,6 +28,7 @@ A curated list of awesome Solana Model Context Protocol (MCP) servers and relate
 - [MCP Meme Deployer](https://github.com/kirabuilds/mcp-meme-deployer) - A Model Context Protocol (MCP) server that allows Claude Desktop to deploy instantly tradable tokens on Solana at zero cost with just a simple conversation.
 
 
+- [Strata Solana Tools](https://github.com/qhuanwrites/strata-mcp) - Remote MCP server for Solana token due diligence: mint/freeze authority, holder concentration, a 0-100 risk score, DEX market data, wallet portfolios and trending tokens. Free tier without signup (500 calls/IP/day), x402 pay-per-call beyond that.
 ## Tools and Libraries
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - A toolkit for connecting AI agents to Solana protocols. Features cross-chain operations, token management, Voltr vault interactions, and multi-agent system support with LangGraph.
 - [GOAT SDK](https://github.com/goat-sdk/goat) - A framework for building and integrating GenAI features with built-in MCP support. Includes tool management, Dev UI playground, and cross-model compatibility.
