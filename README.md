@@ -26,6 +26,7 @@ A curated list of awesome Solana Model Context Protocol (MCP) servers and relate
 - [Memecoin Observatory MCP](https://github.com/tony-42069/solana-mcp.git) - A comprehensive Solana MCP server for analyzing memecoins, tracking trends, and providing AI-powered insights using cultural analysis and on-chain data. Features real-time memecoin radar, social signal analysis, whale wallet tracking, and rugpull protection.
 - [Solana Wallet Security Scanner](https://github.com/mohitparmar1/Solana-Wallet-Security-Scanner) - A MCP server that implements a Solana security analysis system. It allows users to scan wallets for threats, detect suspicious programs, and provides tools for monitoring blockchain activity via @solana/web3.js.
 - [MCP Meme Deployer](https://github.com/kirabuilds/mcp-meme-deployer) - A Model Context Protocol (MCP) server that allows Claude Desktop to deploy instantly tradable tokens on Solana at zero cost with just a simple conversation.
+- [SwapRoute MCP](https://github.com/BotShelfVampire/swaproute-mcp) - A non-custodial cross-chain swap MCP server and CLI for AI agents that supports Solana alongside EVM chains, TON and Sui. It returns live swap quotes and unsigned Solana transactions that the user's own wallet reviews, signs and broadcasts, and never holds keys or funds. The 0.25% fee is shown in every quote. ([Website](https://botshelfvampire.github.io/swaproute-mcp/))
 
 
 ## Tools and Libraries
